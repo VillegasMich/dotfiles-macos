@@ -5,6 +5,7 @@
 tap "asmvik/formulae"
 tap "cavaldos/tap"
 tap "common-fate/granted"
+tap "fuzzyideas/tap"
 tap "gromgit/fuse"
 tap "villegasmich/tap"
 
@@ -89,6 +90,7 @@ cask "stats"
 cask "cavaldos/tap/ice"
 cask "vorssaint"
 cask "macfuse"
+cask "fuzzyideas/tap/pipiri"
 cask "villegasmich/tap/football-menubar"
 
 # --- Apps ---
